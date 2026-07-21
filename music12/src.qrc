@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/dq.png</file>
+        <file>images/last.png</file>
+        <file>images/next.png</file>
+        <file>images/shunxu.png</file>
+        <file>images/suiji.png</file>
+        <file>images/title.png</file>
+        <file>images/zanying.png</file>
+        <file>images/sousuo.png</file>
+        <file>images/back.jpg</file>
+        <file>images/bfpng.png</file>
+        <file>images/flower.jpg</file>
+    </qresource>
+</RCC>
