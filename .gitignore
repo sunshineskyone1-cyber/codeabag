@@ -13,6 +13,7 @@ release/
 *.dll
 *.a
 *.lib
+*.favicon.ico
 
 # 音频存放目录（禁止上传音乐文件）
 downloads/
